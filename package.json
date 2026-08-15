@@ -1,0 +1,50 @@
+{
+	"name": "pi-opencode-go-limits",
+	"version": "0.1.0",
+	"description": "Pi extension that shows the OpenCode Go monthly usage limit for the selected model in the footer status line",
+	"type": "module",
+	"license": "MIT",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"opencode-go",
+		"limits",
+		"usage"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ipmanlk/pi-opencode-go-limits.git"
+	},
+	"homepage": "https://github.com/ipmanlk/pi-opencode-go-limits#readme",
+	"bugs": {
+		"url": "https://github.com/ipmanlk/pi-opencode-go-limits/issues"
+	},
+	"files": [
+		"src",
+		"README.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"format": "prettier --write .",
+		"format:check": "prettier --check .",
+		"check:parse": "tsx scripts/check-parse.ts"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-ai": "^0.84.2",
+		"@earendil-works/pi-coding-agent": "^0.84.2",
+		"@types/node": "^24.0.0",
+		"prettier": "^3.9.6",
+		"tsx": "^4.20.0",
+		"typescript": "^5.9.0"
+	}
+}
